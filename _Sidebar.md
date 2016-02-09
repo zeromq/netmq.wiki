@@ -1,1 +1,1 @@
-Full project documentation is available at http://netmq.readthedocs.org/en/latest/
+Full project documentation is available at [netmq.readthedocs.org](http://netmq.readthedocs.org/en/latest/)
