@@ -1,0 +1,1 @@
+Full project documentation is available at http://netmq.readthedocs.org/en/latest/
