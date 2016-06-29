@@ -119,8 +119,8 @@ Receiving a single frame as a `byte[]`:
 - `IReceivingSocket.Receive(SendReceiveOptions) : byte[]` 
 - `IReceivingSocket.Receive(SendReceiveOptions, out bool) : byte[]` 
 - `IReceivingSocket.Receive(TimeSpan) : byte[]` :point_right:
-  - `ReceiveFrameBytes(): byte`
-  - `ReceiveFrameBytes(out bool): byte`
+  - `ReceiveFrameBytes(): byte[]`
+  - `ReceiveFrameBytes(out bool): byte[]`
   - `TryReceiveFrameBytes(out byte[]) : bool`
   - `TryReceiveFrameBytes(out byte[], out bool) : bool`
   - `TryReceiveFrameBytes(TimeSpan, out byte[]) : bool`
